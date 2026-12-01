@@ -77,26 +77,28 @@
         </div>
 
         <div class="swatches reveal" role="tablist">
-          <button class="swatch active" data-tone="morena">
-            <span class="dot" style="background:linear-gradient(135deg,#6f472b,#c48f5a)"></span>
+          <button class="swatch active" data-tone="morena" role="tab" aria-selected="true">
+            <img src="img/morena.jpg" alt="Morena Iluminada" class="swatch-thumb">
             Morena Iluminada
           </button>
-          <button class="swatch" data-tone="loira">
-            <span class="dot" style="background:linear-gradient(135deg,#d8b67b,#f5e4be)"></span>
+          <button class="swatch" data-tone="loira" role="tab" aria-selected="false">
+            <img src="img/loira.jpg" alt="Loira Solar" class="swatch-thumb">
             Loira Solar
           </button>
-          <button class="swatch" data-tone="acobreado">
-            <span class="dot" style="background:linear-gradient(135deg,#9b3e1f,#df7d46)"></span>
+          <button class="swatch" data-tone="acobreado" role="tab" aria-selected="false">
+            <img src="img/acobreado.jpg" alt="Ruivo e Acobreado" class="swatch-thumb">
             Ruivo &amp; Acobreado
           </button>
-          <button class="swatch" data-tone="natural">
-            <span class="dot" style="background:linear-gradient(135deg,#2a211d,#5f4b40)"></span>
+          <button class="swatch" data-tone="natural" role="tab" aria-selected="false">
+            <img src="img/natural.jpg" alt="Brilho e Cobertura" class="swatch-thumb">
             Brilho &amp; Cobertura
           </button>
         </div>
 
         <div class="tone-panel reveal" aria-live="polite">
-          <div class="tone-swatch-big" id="tone-preview"></div>
+          <div class="tone-photo-frame">
+            <img id="tone-preview" src="img/morena.jpg" alt="Morena Iluminada em Mel e Avelã">
+          </div>
           <div class="tone-body">
             <span class="tone-label" id="tone-label">TÉCNICA AUTORAL</span>
             <h3 id="tone-title">Morena Iluminada em Mel &amp; Avelã</h3>
